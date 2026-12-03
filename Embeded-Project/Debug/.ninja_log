@@ -1,0 +1,13 @@
+# ninja log v5
+0	307	8176895655914401	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/adc_temp.o	14903d861b19ef06
+10	313	8176895655914401	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/gpio_hal.o	22e95b6bccf99682
+15	318	8176895655914401	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/systick.o	2e4e684d80b67afa
+5	324	8176895655924461	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/main.o	469d11c2a6e328e2
+20	339	8176895656271651	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/uart_bt.o	dcc42aa7d59230d8
+345	636	8176895659253103	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Exe/Embedded-Projec.out	9a028a153f8ca98d
+0	112	8176897588731300	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/adc_temp.o	35ca88a46927f5e6
+6	126	8176897588885769	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/gpio_hal.o	c8db2457293a0b0a
+12	131	8176897588825627	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/main.o	ee876c2b038d8184
+19	135	8176897588865739	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/systick.o	c0759c4adbc70bed
+25	147	8176897588978191	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Obj/uart_bt.o	8f8c5bf862819445
+152	224	8176897589909818	E:/ASU/Fall 26/RTES/Project/Embeded-Project/Debug/Exe/Embedded-Projec.out	59f6474b8b76b0cb
